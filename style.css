@@ -1,0 +1,9 @@
+body{background:beige;color:black;font-family:sans-serif}
+#chat{height:400px;border:1px solid beige;overflow:auto;margin:10px;padding:10px}
+.msg{padding:8px;margin:5px;border-radius:10px;width:fit-content}
+.out{background:orange;margin-left:auto}
+.in{background:orange}
+.risk{height:10px;background:#333;margin:10px}
+#bar{height:10px;background:red;width:10%}
+#banner{background:red;padding:10px;display:none;text-align:center}
+.top,.bottom{padding:10px}

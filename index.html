@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Secure Chat ML</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- CryptoJS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+
+<body>
+<div id="header" style="display:none;">
+    Logged in as: <b id="currentUser"></b>
+</div>
+<!-- 🔐 LOGIN SECTION -->
+<div id="auth" class="top">
+    <input id="username" placeholder="Enter Username">
+    <button onclick="setUsername()">Start Chat</button>
+</div>
+
+<!-- 🚨 ALERT BANNER -->
+<div id="banner"></div>
+
+<!-- 📊 RISK BAR -->
+<div class="risk">
+    <div id="bar"></div>
+</div>
+
+<!-- 💬 CHAT AREA -->
+<div id="chatUI" style="display:none;">
+    
+    <div id="chat"></div>
+
+    <div class="bottom">
+        <input id="to" placeholder="Send to (username)">
+        <input id="text" placeholder="Type message">
+        <button onclick="send()">Send</button>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
